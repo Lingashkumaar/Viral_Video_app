@@ -14,7 +14,7 @@ export default function CustomButton({ title, onPress, variant = 'primary' }: Bu
       <TouchableOpacity 
         onPress={onPress}
         className="w-full h-14 border border-slate-700  flex-row items-center justify-center mt-4 active:bg-slate-900"
-        style={{ borderRadius: 16 }}
+        style={{ borderRadius: 30 }}
       >
         
         {/* You can replace this View with a Google Icon SVG if you have one */}
@@ -35,6 +35,7 @@ export default function CustomButton({ title, onPress, variant = 'primary' }: Bu
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 0 }}
         className="w-full h-14 rounded-full items-center justify-center"
+        style={{borderRadius:100}}
       >
         <Text className="text-white font-bold text-lg">{title}</Text>
       </LinearGradient>

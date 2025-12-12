@@ -23,7 +23,7 @@ export default function Login() {
       <CustomInput label="Email" placeholder="you@email.com" icon={Mail} />
       <CustomInput label="Password" placeholder="••••••••" icon={Lock} secureTextEntry />
 
-      <CustomButton title="Login" onPress={() => console.log('Login Pressed')} />
+      <CustomButton title="Login" onPress={() =>  router.replace('/(tabs)/home')} />
 
       <View className="flex-row items-center my-6">
         <View className="flex-1 h-[1px] bg-slate-800" />
